@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Pahiran Website
 
 A multi-vendor e-commerce platform built with Laravel 12.0, featuring a complete marketplace system for sellers, customers, and administrators.
@@ -166,3 +167,6 @@ This project is open-sourced software licensed under the [MIT license](https://o
 ## Support
 
 For support and questions, please open an issue in the repository.
+=======
+# Ecomsite
+>>>>>>> f69ff0c9efc010c60afbfaa8c56efc534cbf9230
